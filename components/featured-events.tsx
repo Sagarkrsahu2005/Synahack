@@ -36,7 +36,7 @@ const featuredEvents = [
 
 export default function FeaturedEvents() {
   return (
-    <section className="py-20 md:py-32 px-4 sm:px-6 lg:px-8 bg-secondary/30">
+    <section className="py-20 md:py-32 px-4 sm:px-6 lg:px-8 bg-black">
       <div className="max-w-7xl mx-auto">
         <div className="mb-12 animate-fade-in-up">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Events</h2>

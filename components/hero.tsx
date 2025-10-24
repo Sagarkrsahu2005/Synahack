@@ -8,7 +8,7 @@ import DottedGlowBackground from "@/components/ui/dotted-glow-background";
 
 export default function Hero() {
   return (
-    <section className="py-20 md:py-32 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden">
+    <section className="py-20 md:py-32 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden bg-black">
       {/* DottedGlowBackground as background */}
       <DottedGlowBackground
         className="pointer-events-none mask-radial-to-90% mask-radial-at-center opacity-20 dark:opacity-100"
